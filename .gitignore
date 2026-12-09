@@ -1,0 +1,8 @@
+node_modules/
+.npm-cache/
+.playwright-browsers/
+dist/
+scripts/qa-shots/
+demo/
+*.log
+.DS_Store

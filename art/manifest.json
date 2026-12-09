@@ -1,0 +1,684 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-09T19:13:16.741Z",
+  "quotaStatus": "complete_all_nb3",
+  "summary": {
+    "total": 44,
+    "NB3": 43,
+    "code": 1,
+    "placeholder": 0
+  },
+  "assets": [
+    {
+      "id": "faceplate-orbital",
+      "category": "faceplate",
+      "instrument": "orbital",
+      "file": "art/processed/faceplates/orbital.jpg",
+      "rawFile": "art/raw/faceplate-orbital.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"ORBITAL\" morphing wavetable synthesizer. Material: brushed dark anodized titanium aluminium (#1B2028 to #2A313C), laser-etched silver-white markings, subtle cyan phosphor (#38E8FF) hairline accents. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"ORBITAL\" in bold custom industrial typography with tiny sub-label \"MORPHING WAVETABLE SYNTHESIZER\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 4 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"OSC\", \"FILTER\", \"ENV\", \"SPACE\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A sleek recessed dark anodized titanium keyboard mounting bay running across the bottom, empty dark interior ready for piano keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "card-orbital",
+      "category": "gallery-card",
+      "instrument": "orbital",
+      "file": "art/processed/cards/orbital.jpg",
+      "rawFile": "art/raw/faceplate-orbital.jpg",
+      "width": 640,
+      "height": 360,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"ORBITAL\" morphing wavetable synthesizer. Material: brushed dark anodized titanium aluminium (#1B2028 to #2A313C), laser-etched silver-white markings, subtle cyan phosphor (#38E8FF) hairline accents. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"ORBITAL\" in bold custom industrial typography with tiny sub-label \"MORPHING WAVETABLE SYNTHESIZER\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 4 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"OSC\", \"FILTER\", \"ENV\", \"SPACE\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A sleek recessed dark anodized titanium keyboard mounting bay running across the bottom, empty dark interior ready for piano keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "faceplate-kiln",
+      "category": "faceplate",
+      "instrument": "kiln",
+      "file": "art/processed/faceplates/kiln.jpg",
+      "rawFile": "art/raw/faceplate-kiln.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"KILN\" 4-operator FM synthesizer. Material: kiln-fired matte warm ivory-bone stoneware ceramic enamel (#E4DACB) with fine speckled mineral glaze, warm brushed brass & copper bezel inlays (#F59E42), crisp dark charcoal-espresso silkscreen typography. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"KILN\" in bold custom industrial typography with tiny sub-label \"4-OPERATOR FM SYNTHESIZER\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 4 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"FM\", \"TONE\", \"ENV\", \"SPACE\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A clean recessed warm brass-framed dark keyboard well across the bottom, empty dark interior ready for piano keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "card-kiln",
+      "category": "gallery-card",
+      "instrument": "kiln",
+      "file": "art/processed/cards/kiln.jpg",
+      "rawFile": "art/raw/faceplate-kiln.jpg",
+      "width": 640,
+      "height": 360,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"KILN\" 4-operator FM synthesizer. Material: kiln-fired matte warm ivory-bone stoneware ceramic enamel (#E4DACB) with fine speckled mineral glaze, warm brushed brass & copper bezel inlays (#F59E42), crisp dark charcoal-espresso silkscreen typography. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"KILN\" in bold custom industrial typography with tiny sub-label \"4-OPERATOR FM SYNTHESIZER\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 4 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"FM\", \"TONE\", \"ENV\", \"SPACE\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A clean recessed warm brass-framed dark keyboard well across the bottom, empty dark interior ready for piano keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "faceplate-luthier",
+      "category": "faceplate",
+      "instrument": "luthier",
+      "file": "art/processed/faceplates/luthier.jpg",
+      "rawFile": "art/raw/faceplate-luthier.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"LUTHIER\" physical-model plucked string instrument. Material: bookmatched hand-rubbed dark American walnut hardwood with rich woodgrain flanking an inlaid brushed aged satin brass control deck, fine acid-etched brass borders and warm gold-ivory markings. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"LUTHIER\" in bold custom industrial typography with tiny sub-label \"PHYSICAL-MODEL PLUCKED STRING\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 3 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"STRING\", \"BODY\", \"SPACE\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A recessed satin-brass and ebony-lined keyboard bay across the bottom, empty dark interior ready for piano keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "card-luthier",
+      "category": "gallery-card",
+      "instrument": "luthier",
+      "file": "art/processed/cards/luthier.jpg",
+      "rawFile": "art/raw/faceplate-luthier.jpg",
+      "width": 640,
+      "height": 360,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"LUTHIER\" physical-model plucked string instrument. Material: bookmatched hand-rubbed dark American walnut hardwood with rich woodgrain flanking an inlaid brushed aged satin brass control deck, fine acid-etched brass borders and warm gold-ivory markings. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"LUTHIER\" in bold custom industrial typography with tiny sub-label \"PHYSICAL-MODEL PLUCKED STRING\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 3 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"STRING\", \"BODY\", \"SPACE\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A recessed satin-brass and ebony-lined keyboard bay across the bottom, empty dark interior ready for piano keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "faceplate-mica",
+      "category": "faceplate",
+      "instrument": "mica",
+      "file": "art/processed/faceplates/mica.jpg",
+      "rawFile": "art/raw/faceplate-mica.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"MICA\" synthesized granular synthesizer. Material: frosted dichroic architectural glass (#D2DCE8) layered over faint brushed silver optical chassis with delicate prismatic violet-cyan (#B794FF) edge refraction and crisp graphite-etched typography. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"MICA\" in bold custom industrial typography with tiny sub-label \"SYNTHESIZED GRANULAR CLOUD ENGINE\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 4 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"BUFFER\", \"GRAIN\", \"TONE\", \"SPACE\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A sleek recessed smoked-glass and silver keyboard trough across the bottom, empty dark interior ready for piano keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "card-mica",
+      "category": "gallery-card",
+      "instrument": "mica",
+      "file": "art/processed/cards/mica.jpg",
+      "rawFile": "art/raw/faceplate-mica.jpg",
+      "width": 640,
+      "height": 360,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"MICA\" synthesized granular synthesizer. Material: frosted dichroic architectural glass (#D2DCE8) layered over faint brushed silver optical chassis with delicate prismatic violet-cyan (#B794FF) edge refraction and crisp graphite-etched typography. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"MICA\" in bold custom industrial typography with tiny sub-label \"SYNTHESIZED GRANULAR CLOUD ENGINE\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 4 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"BUFFER\", \"GRAIN\", \"TONE\", \"SPACE\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A sleek recessed smoked-glass and silver keyboard trough across the bottom, empty dark interior ready for piano keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "faceplate-foundry",
+      "category": "faceplate",
+      "instrument": "foundry",
+      "file": "art/processed/faceplates/foundry.jpg",
+      "rawFile": "art/raw/faceplate-foundry.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"FOUNDRY\" analog-synthesized drum machine and 16-step sequencer. Material: cast iron and raw architectural concrete with subtle micro-pores framed in heavy matte black powder-coated steel, bold stencil-inspired white and amber-orange (#FF6B2B) silkscreen legends. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"FOUNDRY\" in bold custom industrial typography with tiny sub-label \"ANALOG-SYNTHESIZED DRUM MACHINE\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 3 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"SEQ\", \"VOICE\", \"MASTER\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A heavy recessed matte-black cast-iron drum pad and 16-step sequencer tray running across the bottom, empty dark tray interior ready for 8 trigger pads and 16 illuminated step keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "card-foundry",
+      "category": "gallery-card",
+      "instrument": "foundry",
+      "file": "art/processed/cards/foundry.jpg",
+      "rawFile": "art/raw/faceplate-foundry.jpg",
+      "width": 640,
+      "height": 360,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"FOUNDRY\" analog-synthesized drum machine and 16-step sequencer. Material: cast iron and raw architectural concrete with subtle micro-pores framed in heavy matte black powder-coated steel, bold stencil-inspired white and amber-orange (#FF6B2B) silkscreen legends. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"FOUNDRY\" in bold custom industrial typography with tiny sub-label \"ANALOG-SYNTHESIZED DRUM MACHINE\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 3 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"SEQ\", \"VOICE\", \"MASTER\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A heavy recessed matte-black cast-iron drum pad and 16-step sequencer tray running across the bottom, empty dark tray interior ready for 8 trigger pads and 16 illuminated step keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "faceplate-rosin",
+      "category": "faceplate",
+      "instrument": "rosin",
+      "file": "art/processed/faceplates/rosin.jpg",
+      "rawFile": "art/raw/faceplate-rosin.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"ROSIN\" bowed and modal resonator synthesizer. Material: deep glossy dark amber-mahogany rosin lacquer (#3B1510) with delicate satin gold-leaf hairline borders (#E8A838), matte ebony side rails, and fine champagne-gold engraved typography. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"ROSIN\" in bold custom industrial typography with tiny sub-label \"BOWED & MODAL RESONATOR SYNTH\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 4 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"BOW\", \"MODAL\", \"ENV\", \"SPACE\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A recessed matte-ebony and gold-trimmed keyboard bay across the bottom, empty dark interior ready for piano keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "card-rosin",
+      "category": "gallery-card",
+      "instrument": "rosin",
+      "file": "art/processed/cards/rosin.jpg",
+      "rawFile": "art/raw/faceplate-rosin.jpg",
+      "width": 640,
+      "height": 360,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"ROSIN\" bowed and modal resonator synthesizer. Material: deep glossy dark amber-mahogany rosin lacquer (#3B1510) with delicate satin gold-leaf hairline borders (#E8A838), matte ebony side rails, and fine champagne-gold engraved typography. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"ROSIN\" in bold custom industrial typography with tiny sub-label \"BOWED & MODAL RESONATOR SYNTH\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 4 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"BOW\", \"MODAL\", \"ENV\", \"SPACE\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A recessed matte-ebony and gold-trimmed keyboard bay across the bottom, empty dark interior ready for piano keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "faceplate-chorale",
+      "category": "faceplate",
+      "instrument": "chorale",
+      "file": "art/processed/faceplates/chorale.jpg",
+      "rawFile": "art/raw/faceplate-chorale.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"CHORALE\" vintage vocal formant choir synthesizer. Material: glossy vintage cream-ivory 1950s laboratory bakelite (#E5DCC8) with warm gilded brass inlaid borders, deep burgundy-rose (#E85D75) and espresso-brown mid-century engraved broadcast typography. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"CHORALE\" in bold custom industrial typography with tiny sub-label \"VOCAL FORMANT CHOIR SYNTHESIZER\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 4 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"FORMANT\", \"VOICE\", \"ENV\", \"SPACE\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A recessed dark walnut and gilded-brass keyboard bay across the bottom, empty dark interior ready for piano keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "card-chorale",
+      "category": "gallery-card",
+      "instrument": "chorale",
+      "file": "art/processed/cards/chorale.jpg",
+      "rawFile": "art/raw/faceplate-chorale.jpg",
+      "width": 640,
+      "height": 360,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"CHORALE\" vintage vocal formant choir synthesizer. Material: glossy vintage cream-ivory 1950s laboratory bakelite (#E5DCC8) with warm gilded brass inlaid borders, deep burgundy-rose (#E85D75) and espresso-brown mid-century engraved broadcast typography. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"CHORALE\" in bold custom industrial typography with tiny sub-label \"VOCAL FORMANT CHOIR SYNTHESIZER\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 4 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"FORMANT\", \"VOICE\", \"ENV\", \"SPACE\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A recessed dark walnut and gilded-brass keyboard bay across the bottom, empty dark interior ready for piano keys.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "faceplate-basalt",
+      "category": "faceplate",
+      "instrument": "basalt",
+      "file": "art/processed/faceplates/basalt.jpg",
+      "rawFile": "art/raw/faceplate-basalt.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"BASALT\" monophonic acid and ladder bass synthesizer. Material: textured matte black volcanic basalt charcoal 1980s laboratory CRT enclosure (#161A18), vivid acid phosphor-green (#76FF3A) silkscreen technical markings, curved retro CRT monitor glass bezel in the top-right screen bay. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"BASALT\" in bold custom industrial typography with tiny sub-label \"MONOPHONIC ACID & LADDER BASS\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 4 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"OSC\", \"FILTER\", \"SEQ\", \"MASTER\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A recessed matte-basalt technical bay across the bottom ready for compact acid bass keys and step LEDs, empty dark interior.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "card-basalt",
+      "category": "gallery-card",
+      "instrument": "basalt",
+      "file": "art/processed/cards/basalt.jpg",
+      "rawFile": "art/raw/faceplate-basalt.jpg",
+      "width": 640,
+      "height": 360,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Hardware faceplate for \"BASALT\" monophonic acid and ladder bass synthesizer. Material: textured matte black volcanic basalt charcoal 1980s laboratory CRT enclosure (#161A18), vivid acid phosphor-green (#76FF3A) silkscreen technical markings, curved retro CRT monitor glass bezel in the top-right screen bay. \nStrict VST front-panel layout:\n- Top header band (top 22% of height):\n  - Top-left (x 3% to 35%): Sculpted engraved hardware nameplate reading \"BASALT\" in bold custom industrial typography with tiny sub-label \"MONOPHONIC ACID & LADDER BASS\" and small \"NBT\" pack emblem.\n  - Top-center-right (x 38% to 96%, y 4% to 21%): Recessed dark obsidian glass display bezel with completely empty pitch-black interior screen (no graphics inside the screen, ready for live digital oscilloscope overlay).\n- Middle control zone (y 25% to 73%): 4 clean side-by-side framed modular sections divided by fine engraved hairlines with crisp uppercase section titles baked at the top of each section: \"OSC\", \"FILTER\", \"SEQ\", \"MASTER\". CRITICAL: Leave the interior of every section completely open flat material surface with NO knobs, NO sliders, NO buttons, and NO dials drawn inside so real interactive controls can be mounted cleanly.\n- Bottom well (y 76% to 97%): A recessed matte-basalt technical bay across the bottom ready for compact acid bass keys and step LEDs, empty dark interior.\n- Four tiny recessed corner mounting screws, subtle chamfered outer chassis frame, even soft diffused overhead studio lighting with crisp micro-textures."
+    },
+    {
+      "id": "knob-orbital",
+      "category": "knob",
+      "instrument": "orbital",
+      "file": "art/processed/knobs/orbital.png",
+      "rawFile": "art/raw/knob-orbital.jpg",
+      "width": 256,
+      "height": 256,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Single isolated circular hardware synthesizer rotary knob photographed strictly flat top-down orthographic view (dead-center, zero perspective), placed on a completely flat uniform bright magenta chroma-key background (#FF00FF, no shadows cast onto the magenta background). Material: precision machined dark anodized titanium with fine knurled outer grip rim, brushed silver chamfered top cap, and a crisp glowing sapphire-blue & white pointer indicator notch pointing straight UP to 12 o'clock. Clean studio macro product render."
+    },
+    {
+      "id": "knob-kiln",
+      "category": "knob",
+      "instrument": "kiln",
+      "file": "art/processed/knobs/kiln.png",
+      "rawFile": "art/raw/knob-kiln.jpg",
+      "width": 256,
+      "height": 256,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Single isolated circular hardware synthesizer rotary knob photographed strictly flat top-down orthographic view (dead-center, zero perspective), placed on a completely flat uniform bright magenta chroma-key background (#FF00FF, no shadows on the magenta). Material: hammered warm copper skirt with matte glazed dark stoneware ceramic top cap and a crisp inlaid warm ivory indicator line pointing straight UP to 12 o'clock."
+    },
+    {
+      "id": "knob-luthier",
+      "category": "knob",
+      "instrument": "luthier",
+      "file": "art/processed/knobs/luthier.png",
+      "rawFile": "art/raw/knob-luthier.jpg",
+      "width": 256,
+      "height": 256,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Single isolated circular hardware synthesizer rotary knob photographed strictly flat top-down orthographic view (dead-center, zero perspective), placed on a completely flat uniform bright magenta chroma-key background (#FF00FF, no shadows on the magenta). Material: turned dark walnut wood grip with inlaid aged satin brass center medallion and a crisp dark-etched ivory pointer line pointing straight UP to 12 o'clock."
+    },
+    {
+      "id": "knob-mica",
+      "category": "knob",
+      "instrument": "mica",
+      "file": "art/processed/knobs/mica.png",
+      "rawFile": "art/raw/knob-mica.jpg",
+      "width": 256,
+      "height": 256,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Single isolated circular hardware synthesizer rotary knob photographed strictly flat top-down orthographic view (dead-center, zero perspective), placed on a completely flat uniform bright magenta chroma-key background (#FF00FF, no shadows on the magenta). Material: frosted translucent optical acrylic outer ring over brushed silver aluminium core with a crisp violet-graphite indicator notch pointing straight UP to 12 o'clock."
+    },
+    {
+      "id": "knob-foundry",
+      "category": "knob",
+      "instrument": "foundry",
+      "file": "art/processed/knobs/foundry.png",
+      "rawFile": "art/raw/knob-foundry.jpg",
+      "width": 256,
+      "height": 256,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Single isolated circular hardware drum machine rotary knob photographed strictly flat top-down orthographic view (dead-center, zero perspective), placed on a completely flat uniform bright magenta chroma-key background (#FF00FF, no shadows on the magenta). Material: heavy matte-black powder-coated knurled steel industrial dial with bold safety-orange (#FF6B1A) painted pointer stripe pointing straight UP to 12 o'clock."
+    },
+    {
+      "id": "knob-rosin",
+      "category": "knob",
+      "instrument": "rosin",
+      "file": "art/processed/knobs/rosin.png",
+      "rawFile": "art/raw/knob-rosin.jpg",
+      "width": 256,
+      "height": 256,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Single isolated circular hardware synthesizer rotary knob photographed strictly flat top-down orthographic view (dead-center, zero perspective), placed on a completely flat uniform bright magenta chroma-key background (#FF00FF, no shadows on the magenta). Material: polished dark ebony and deep burgundy lacquer fluted cap trimmed with a thin satin gold-leaf ring and crisp gold pointer line pointing straight UP to 12 o'clock."
+    },
+    {
+      "id": "knob-chorale",
+      "category": "knob",
+      "instrument": "chorale",
+      "file": "art/processed/knobs/chorale.png",
+      "rawFile": "art/raw/knob-chorale.jpg",
+      "width": 256,
+      "height": 256,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Single isolated circular vintage 1950s laboratory rotary knob photographed strictly flat top-down orthographic view (dead-center, zero perspective), placed on a completely flat uniform bright magenta chroma-key background (#FF00FF, no shadows on the magenta). Material: glossy black fluted bakelite skirt with brushed aluminium center cap and bold cream-ivory pointer line pointing straight UP to 12 o'clock."
+    },
+    {
+      "id": "knob-basalt",
+      "category": "knob",
+      "instrument": "basalt",
+      "file": "art/processed/knobs/basalt.png",
+      "rawFile": "art/raw/knob-basalt.jpg",
+      "width": 256,
+      "height": 256,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Single isolated circular classic 1980s acid bass synthesizer rotary knob photographed strictly flat top-down orthographic view (dead-center, zero perspective), placed on a completely flat uniform bright magenta chroma-key background (#FF00FF, no shadows on the magenta). Material: dark charcoal ribbed rubberized skirt with brushed silver top disc and bright phosphor-green (#4ADE80) pointer stripe pointing straight UP to 12 o'clock."
+    },
+    {
+      "id": "dial-ring-light",
+      "category": "dial",
+      "instrument": "shared",
+      "file": "art/processed/controls/dial-ring-light.png",
+      "rawFile": "art/raw/dial-ring-light.jpg",
+      "width": 256,
+      "height": 256,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        0,
+        255,
+        0
+      ],
+      "prompt": "Single isolated precision engraved circular synthesizer dial scale ring photographed strictly flat top-down orthographic view on a completely flat uniform bright neon green chroma-key background (#00FF00). A crisp thin brushed-silver ring of 21 radial tick marks spanning from 7 o'clock clockwise to 5 o'clock (270-degree arc, leaving bottom gap open) with slightly longer ticks at 7, 12, and 5 o'clock, and completely hollow bright green (#00FF00) center inside the ring. No knob in center, crisp metallic precision."
+    },
+    {
+      "id": "dial-ring-dark",
+      "category": "dial",
+      "instrument": "shared",
+      "file": "art/processed/controls/dial-ring-dark.png",
+      "rawFile": "art/raw/dial-ring-dark.jpg",
+      "width": 256,
+      "height": 256,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        0,
+        255,
+        0
+      ],
+      "prompt": "Single isolated precision dark-ink engraved circular synthesizer dial scale ring photographed strictly flat top-down orthographic view on a completely flat uniform bright neon green chroma-key background (#00FF00). A crisp thin charcoal-graphite ring of 21 radial tick marks spanning from 7 o'clock clockwise to 5 o'clock (270-degree arc, leaving bottom gap open) with slightly longer ticks at 7, 12, and 5 o'clock, and completely hollow bright green (#00FF00) center inside the ring. No knob in center."
+    },
+    {
+      "id": "slider-track",
+      "category": "slider",
+      "instrument": "shared",
+      "file": "art/processed/controls/slider-track.png",
+      "rawFile": "art/raw/slider-kit.jpg",
+      "width": 96,
+      "height": 280,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Two isolated hardware synthesizer fader components arranged cleanly side by side (left half and right half, wide spacing) in strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF, no shadows on magenta). Left half: a single vertical recessed dark metal fader slot track with fine horizontal tick marks along both sides. Right half: a single rectangular machined dark anodized aluminium concave fader cap with a crisp white horizontal center indicator stripe."
+    },
+    {
+      "id": "slider-cap",
+      "category": "slider",
+      "instrument": "shared",
+      "file": "art/processed/controls/slider-cap.png",
+      "rawFile": "art/raw/slider-kit.jpg",
+      "width": 96,
+      "height": 144,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Two isolated hardware synthesizer fader components arranged cleanly side by side (left half and right half, wide spacing) in strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF, no shadows on magenta). Left half: a single vertical recessed dark metal fader slot track with fine horizontal tick marks along both sides. Right half: a single rectangular machined dark anodized aluminium concave fader cap with a crisp white horizontal center indicator stripe."
+    },
+    {
+      "id": "switch-off",
+      "category": "switch",
+      "instrument": "shared",
+      "file": "art/processed/controls/switch-off.png",
+      "rawFile": "art/raw/switch-kit.jpg",
+      "width": 160,
+      "height": 160,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Two isolated vintage metallic hardware synthesizer toggle switches side by side (left half and right half, well separated) photographed strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF, no shadows on magenta). Left switch: chrome hex nut collar with metallic bat toggle lever flipped DOWN (OFF position, subtle unlit dark indicator dot above). Right switch: identical chrome hex nut collar with metallic bat toggle lever flipped UP (ON position, warm glowing amber-white LED dot above)."
+    },
+    {
+      "id": "switch-on",
+      "category": "switch",
+      "instrument": "shared",
+      "file": "art/processed/controls/switch-on.png",
+      "rawFile": "art/raw/switch-kit.jpg",
+      "width": 160,
+      "height": 160,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Two isolated vintage metallic hardware synthesizer toggle switches side by side (left half and right half, well separated) photographed strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF, no shadows on magenta). Left switch: chrome hex nut collar with metallic bat toggle lever flipped DOWN (OFF position, subtle unlit dark indicator dot above). Right switch: identical chrome hex nut collar with metallic bat toggle lever flipped UP (ON position, warm glowing amber-white LED dot above)."
+    },
+    {
+      "id": "pad-off",
+      "category": "pad",
+      "instrument": "foundry",
+      "file": "art/processed/controls/pad-off.png",
+      "rawFile": "art/raw/pad-kit.jpg",
+      "width": 160,
+      "height": 160,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Three isolated square-rectangular tactile hardware drum machine step buttons arranged neatly in a horizontal row of 3 (left, center, right with wide gaps) photographed strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF). Left pad: matte charcoal rubberized step key with unlit dark translucent LED strip at top. Center pad: identical charcoal step key with warm safety-orange (#FF6B1A) illuminated LED strip and subtle backlit rim. Right pad: identical step key glowing brightly with vivid white-amber active trigger illumination."
+    },
+    {
+      "id": "pad-on",
+      "category": "pad",
+      "instrument": "foundry",
+      "file": "art/processed/controls/pad-on.png",
+      "rawFile": "art/raw/pad-kit.jpg",
+      "width": 160,
+      "height": 160,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Three isolated square-rectangular tactile hardware drum machine step buttons arranged neatly in a horizontal row of 3 (left, center, right with wide gaps) photographed strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF). Left pad: matte charcoal rubberized step key with unlit dark translucent LED strip at top. Center pad: identical charcoal step key with warm safety-orange (#FF6B1A) illuminated LED strip and subtle backlit rim. Right pad: identical step key glowing brightly with vivid white-amber active trigger illumination."
+    },
+    {
+      "id": "pad-active",
+      "category": "pad",
+      "instrument": "foundry",
+      "file": "art/processed/controls/pad-active.png",
+      "rawFile": "art/raw/pad-kit.jpg",
+      "width": 160,
+      "height": 160,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Three isolated square-rectangular tactile hardware drum machine step buttons arranged neatly in a horizontal row of 3 (left, center, right with wide gaps) photographed strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF). Left pad: matte charcoal rubberized step key with unlit dark translucent LED strip at top. Center pad: identical charcoal step key with warm safety-orange (#FF6B1A) illuminated LED strip and subtle backlit rim. Right pad: identical step key glowing brightly with vivid white-amber active trigger illumination."
+    },
+    {
+      "id": "key-classic-white",
+      "category": "keyboard",
+      "instrument": "shared",
+      "file": "art/processed/keys/classic-white.png",
+      "rawFile": "art/raw/keys-classic.jpg",
+      "width": 84,
+      "height": 240,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Four isolated individual synthesizer piano keys arranged neatly side by side in a row of 4 (clearly separated, vertical orientation) photographed strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF). Key 1 (left): sleek boutique warm vintage ivory-cream white piano key, subtle bevels, unpressed. Key 2: same ivory white key depressed slightly with a warm golden-amber backlit glow along its top seam. Key 3: matte sculpted ebony black sharp key, unpressed. Key 4 (right): same ebony black sharp key depressed with a warm amber backlit edge glow."
+    },
+    {
+      "id": "key-classic-white-down",
+      "category": "keyboard",
+      "instrument": "shared",
+      "file": "art/processed/keys/classic-white-down.png",
+      "rawFile": "art/raw/keys-classic.jpg",
+      "width": 84,
+      "height": 240,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Four isolated individual synthesizer piano keys arranged neatly side by side in a row of 4 (clearly separated, vertical orientation) photographed strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF). Key 1 (left): sleek boutique warm vintage ivory-cream white piano key, subtle bevels, unpressed. Key 2: same ivory white key depressed slightly with a warm golden-amber backlit glow along its top seam. Key 3: matte sculpted ebony black sharp key, unpressed. Key 4 (right): same ebony black sharp key depressed with a warm amber backlit edge glow."
+    },
+    {
+      "id": "key-classic-black",
+      "category": "keyboard",
+      "instrument": "shared",
+      "file": "art/processed/keys/classic-black.png",
+      "rawFile": "art/raw/keys-classic.jpg",
+      "width": 56,
+      "height": 160,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Four isolated individual synthesizer piano keys arranged neatly side by side in a row of 4 (clearly separated, vertical orientation) photographed strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF). Key 1 (left): sleek boutique warm vintage ivory-cream white piano key, subtle bevels, unpressed. Key 2: same ivory white key depressed slightly with a warm golden-amber backlit glow along its top seam. Key 3: matte sculpted ebony black sharp key, unpressed. Key 4 (right): same ebony black sharp key depressed with a warm amber backlit edge glow."
+    },
+    {
+      "id": "key-classic-black-down",
+      "category": "keyboard",
+      "instrument": "shared",
+      "file": "art/processed/keys/classic-black-down.png",
+      "rawFile": "art/raw/keys-classic.jpg",
+      "width": 56,
+      "height": 160,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Four isolated individual synthesizer piano keys arranged neatly side by side in a row of 4 (clearly separated, vertical orientation) photographed strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF). Key 1 (left): sleek boutique warm vintage ivory-cream white piano key, subtle bevels, unpressed. Key 2: same ivory white key depressed slightly with a warm golden-amber backlit glow along its top seam. Key 3: matte sculpted ebony black sharp key, unpressed. Key 4 (right): same ebony black sharp key depressed with a warm amber backlit edge glow."
+    },
+    {
+      "id": "key-dark-white",
+      "category": "keyboard",
+      "instrument": "shared",
+      "file": "art/processed/keys/dark-white.png",
+      "rawFile": "art/raw/keys-dark.jpg",
+      "width": 84,
+      "height": 240,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Four isolated individual modern boutique synthesizer keys arranged neatly side by side in a row of 4 (clearly separated, vertical orientation) photographed strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF). Key 1 (left): cool satin pearl-silver/slate modern synth natural key, crisp machined bevel, unpressed. Key 2: same natural key depressed with a vivid cyan-blue underglow along its upper edge. Key 3: stealth matte anodized obsidian black sharp key, unpressed. Key 4 (right): same obsidian black sharp key depressed with a crisp cyan-blue illuminated edge highlight."
+    },
+    {
+      "id": "key-dark-white-down",
+      "category": "keyboard",
+      "instrument": "shared",
+      "file": "art/processed/keys/dark-white-down.png",
+      "rawFile": "art/raw/keys-dark.jpg",
+      "width": 84,
+      "height": 240,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Four isolated individual modern boutique synthesizer keys arranged neatly side by side in a row of 4 (clearly separated, vertical orientation) photographed strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF). Key 1 (left): cool satin pearl-silver/slate modern synth natural key, crisp machined bevel, unpressed. Key 2: same natural key depressed with a vivid cyan-blue underglow along its upper edge. Key 3: stealth matte anodized obsidian black sharp key, unpressed. Key 4 (right): same obsidian black sharp key depressed with a crisp cyan-blue illuminated edge highlight."
+    },
+    {
+      "id": "key-dark-black",
+      "category": "keyboard",
+      "instrument": "shared",
+      "file": "art/processed/keys/dark-black.png",
+      "rawFile": "art/raw/keys-dark.jpg",
+      "width": 56,
+      "height": 160,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Four isolated individual modern boutique synthesizer keys arranged neatly side by side in a row of 4 (clearly separated, vertical orientation) photographed strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF). Key 1 (left): cool satin pearl-silver/slate modern synth natural key, crisp machined bevel, unpressed. Key 2: same natural key depressed with a vivid cyan-blue underglow along its upper edge. Key 3: stealth matte anodized obsidian black sharp key, unpressed. Key 4 (right): same obsidian black sharp key depressed with a crisp cyan-blue illuminated edge highlight."
+    },
+    {
+      "id": "key-dark-black-down",
+      "category": "keyboard",
+      "instrument": "shared",
+      "file": "art/processed/keys/dark-black-down.png",
+      "rawFile": "art/raw/keys-dark.jpg",
+      "width": 56,
+      "height": 160,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": [
+        255,
+        0,
+        255
+      ],
+      "prompt": "Four isolated individual modern boutique synthesizer keys arranged neatly side by side in a row of 4 (clearly separated, vertical orientation) photographed strictly flat top-down orthographic view on a completely flat uniform bright magenta chroma-key background (#FF00FF). Key 1 (left): cool satin pearl-silver/slate modern synth natural key, crisp machined bevel, unpressed. Key 2: same natural key depressed with a vivid cyan-blue underglow along its upper edge. Key 3: stealth matte anodized obsidian black sharp key, unpressed. Key 4 (right): same obsidian black sharp key depressed with a crisp cyan-blue illuminated edge highlight."
+    },
+    {
+      "id": "gallery-backdrop",
+      "category": "gallery",
+      "instrument": "pack",
+      "file": "art/processed/pack/gallery-backdrop.jpg",
+      "rawFile": "art/raw/gallery-backdrop.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Photorealistic 16:9 widescreen flat orthographic straight-on front-panel view (strictly 90-degree flat lay, zero perspective tilt, zero 3D angle, filling the entire 16:9 frame edge-to-edge like a real VST plugin hardware UI skin). Luxury modular audio studio hardware rack cabinet wall for \"NBT VST PACK\". Material: dark architectural matte brushed obsidian aluminium studio rack frame with subtle walnut wood side cheeks, warm overhead gallery spot-lighting casting soft vignette gradients, brushed titanium header fascia across the top 15% featuring the sculpted metallic wordmark \"NBT VST PACK\" on the left and subtle technical subtitle \"SERIES 01 // EIGHT HARDWARE-SKINNED DSP INSTRUMENTS\". The central area (y 18% to 92%) is a clean dark recessed brushed-slate equipment bay ready to mount 8 instrument rack modules in a 4x2 grid (leave the center bay clean dark textured steel with subtle rack rails and screw holes, no instruments drawn inside)."
+    },
+    {
+      "id": "end-card",
+      "category": "endcard",
+      "instrument": "pack",
+      "file": "art/processed/pack/end-card.jpg",
+      "rawFile": "art/raw/end-card.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source": "NB3",
+      "placeholder": false,
+      "chromaKey": null,
+      "prompt": "Cinematic 16:9 widescreen studio product end-card poster for \"NBT VST PACK\". Dark obsidian velvet-slate studio backdrop with dramatic rim lighting illuminating a curated flat-lay composition of real tactile synthesizer materials along the edges (brushed gunmetal aluminium, walnut wood & satin brass, glazed terracotta ceramic, frosted glass, raw concrete with safety orange, burgundy lacquer with gold leaf, glossy bakelite, phosphor green CRT glow). Centered in the dark breathing space: bold sculpted metallic chrome-and-ivory typography reading \"NBT VST PACK\" with crisp clean sub-caption underneath reading \"8 ORIGINAL DSP INSTRUMENTS\" and subtle \"AUDIOWORKLET • ZERO SAMPLES\" technical engraving. Editorial boutique industrial design photography, razor sharp typography, ultra clean."
+    },
+    {
+      "id": "live-display-canvas",
+      "category": "live-data",
+      "instrument": "shared",
+      "file": "src/ui/components/DisplayCanvas.ts",
+      "width": 0,
+      "height": 0,
+      "source": "code",
+      "placeholder": false,
+      "prompt": null,
+      "note": "Live real-time oscilloscope, wavetable/formant/granular/FM/drum telemetry, and stereo VU meters rendered inside NB3 recessed display bezels."
+    }
+  ]
+}
