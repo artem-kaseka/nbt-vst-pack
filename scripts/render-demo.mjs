@@ -323,7 +323,7 @@ async function main() {
     }
     const dur = Number(probe.format.duration);
     const sampleTimes = [
-      0.5, 3.0, 7.0, 11.0, 15.0, 19.0, 23.0, 27.0, 31.0, 36.5, 43.0, Math.max(0.5, dur - 1.5),
+      1.8, 4.65, 8.0, 13.3, 16.5, 22.0, 28.0, 32.7, 36.5, 43.5, 49.5, 53.9, 58.0, 66.0, Math.max(0.5, dur - 1.5),
     ].filter((t) => t < dur - 0.1);
 
     for (let idx = 0; idx < sampleTimes.length; idx++) {

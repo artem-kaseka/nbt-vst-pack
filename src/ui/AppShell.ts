@@ -232,10 +232,14 @@ export class NbtAppShell {
     this.manualSeekMode = true;
     this.setDemoMode(true);
 
+    if (frame.view === 'gallery') {
+      if (this.currentView !== 'gallery') this.showGallery();
+      this.galleryView.setDemoSelection(frame.galleryHighlight ?? null);
+      return;
+    }
+
     if (frame.view === 'endcard' || !frame.instrumentId) {
-      if (frame.view === 'gallery') {
-        if (this.currentView !== 'gallery') this.showGallery();
-      } else if (this.currentView !== 'endcard') {
+      if (this.currentView !== 'endcard') {
         this.showEndCard();
       }
       return;

@@ -46,6 +46,14 @@ export interface EngineAdapter {
 /**
  * Matches DemoFrameState from docs/ENGINE-API.md for deterministic seek rendering.
  */
+export interface GalleryDemoHighlight {
+  hoveredId: InstrumentId | null;
+  clicking: boolean;
+  cursorX: number; // 0..100 (% of 1920 stage width)
+  cursorY: number; // 0..100 (% of 1080 stage height)
+  visible: boolean;
+}
+
 export interface DemoFrameStateLike {
   timeSec: number;
   durationSec: number;
@@ -63,6 +71,7 @@ export interface DemoFrameStateLike {
   pitchBend: number;
   modWheel: number;
   segmentProgress: number;
+  galleryHighlight?: GalleryDemoHighlight | null;
 }
 
 export interface ArtManifestEntry {

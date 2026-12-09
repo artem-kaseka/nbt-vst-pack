@@ -3,6 +3,7 @@
 
 import type { InstrumentId, InstrumentSpec } from '@engine/types';
 import { getControlUrls, getGalleryCardUrl } from '../art';
+import type { GalleryDemoHighlight } from '../types';
 
 export interface GalleryViewOptions {
   instruments: InstrumentSpec[];
@@ -15,6 +16,9 @@ export class GalleryView {
   private readonly midiBadgeEl: HTMLDivElement;
   private readonly midiLedEl: HTMLDivElement;
   private readonly midiTextEl: HTMLSpanElement;
+  private readonly cardById = new Map<InstrumentId, HTMLButtonElement>();
+  private readonly cursorEl: HTMLDivElement;
+  private readonly cursorRingEl: HTMLDivElement;
 
   constructor(opts: GalleryViewOptions) {
     const shared = getControlUrls();
@@ -103,10 +107,40 @@ export class GalleryView {
       card.appendChild(meta);
 
       card.addEventListener('click', () => opts.onSelectInstrument(inst.id));
+      this.cardById.set(inst.id, card);
       grid.appendChild(card);
     });
 
     this.el.appendChild(grid);
+
+    // Deterministic demo pointer overlay (hidden unless active in demo timeline)
+    this.cursorEl = document.createElement('div');
+    this.cursorEl.className = 'nbt-demo-cursor';
+    this.cursorEl.innerHTML = `<svg width="32" height="32" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 3L22 14.5L13.8 16.2L10.5 24L5 3Z" fill="#ffffff" stroke="#090b10" stroke-width="2" stroke-linejoin="round"/></svg>`;
+    this.cursorRingEl = document.createElement('div');
+    this.cursorRingEl.className = 'nbt-demo-cursor-ring';
+    this.cursorEl.appendChild(this.cursorRingEl);
+    this.el.appendChild(this.cursorEl);
+  }
+
+  setDemoSelection(highlight: GalleryDemoHighlight | null | undefined): void {
+    const hovered = highlight?.hoveredId ?? null;
+    const clicking = Boolean(highlight?.clicking);
+
+    for (const [id, card] of this.cardById) {
+      const isTarget = id === hovered;
+      card.classList.toggle('is-demo-hover', isTarget && !clicking);
+      card.classList.toggle('is-demo-click', isTarget && clicking);
+    }
+
+    if (highlight && highlight.visible) {
+      this.cursorEl.classList.add('is-visible');
+      this.cursorEl.classList.toggle('is-clicking', clicking);
+      this.cursorEl.style.left = `${highlight.cursorX.toFixed(2)}%`;
+      this.cursorEl.style.top = `${highlight.cursorY.toFixed(2)}%`;
+    } else {
+      this.cursorEl.classList.remove('is-visible', 'is-clicking');
+    }
   }
 
   setMidiStatus(connected: boolean, devices: string[]): void {
