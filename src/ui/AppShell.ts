@@ -50,6 +50,13 @@ export class NbtAppShell {
   private readonly rootEl: HTMLDivElement;
   private readonly stageEl: HTMLDivElement;
   private readonly viewSlotEl: HTMLDivElement;
+  private readonly cinemaVignetteEl: HTMLDivElement;
+  private readonly cinemaRimEl: HTMLDivElement;
+  private readonly cinemaFlashEl: HTMLDivElement;
+  private readonly cinemaFadeEl: HTMLDivElement;
+  private readonly cinemaBannerEl: HTMLDivElement;
+  private readonly cinemaBannerEyebrowEl: HTMLDivElement;
+  private readonly cinemaBannerTitleEl: HTMLDivElement;
   private readonly resizeObserver: ResizeObserver;
 
   private readonly galleryView: GalleryView;
@@ -83,9 +90,37 @@ export class NbtAppShell {
     this.stageEl.className = 'nbt-stage';
 
     this.viewSlotEl = document.createElement('div');
+    this.viewSlotEl.className = 'nbt-camera-rig';
     this.viewSlotEl.style.width = '100%';
     this.viewSlotEl.style.height = '100%';
     this.stageEl.appendChild(this.viewSlotEl);
+
+    // Cinema overlay layers (inert unless driven by applyDemoFrame)
+    this.cinemaVignetteEl = document.createElement('div');
+    this.cinemaVignetteEl.className = 'nbt-cinema-vignette';
+    this.stageEl.appendChild(this.cinemaVignetteEl);
+
+    this.cinemaRimEl = document.createElement('div');
+    this.cinemaRimEl.className = 'nbt-cinema-rim';
+    this.stageEl.appendChild(this.cinemaRimEl);
+
+    this.cinemaBannerEl = document.createElement('div');
+    this.cinemaBannerEl.className = 'nbt-cinema-banner';
+    this.cinemaBannerEyebrowEl = document.createElement('div');
+    this.cinemaBannerEyebrowEl.className = 'nbt-cinema-banner-eyebrow';
+    this.cinemaBannerTitleEl = document.createElement('div');
+    this.cinemaBannerTitleEl.className = 'nbt-cinema-banner-title';
+    this.cinemaBannerEl.appendChild(this.cinemaBannerEyebrowEl);
+    this.cinemaBannerEl.appendChild(this.cinemaBannerTitleEl);
+    this.stageEl.appendChild(this.cinemaBannerEl);
+
+    this.cinemaFlashEl = document.createElement('div');
+    this.cinemaFlashEl.className = 'nbt-cinema-flash';
+    this.stageEl.appendChild(this.cinemaFlashEl);
+
+    this.cinemaFadeEl = document.createElement('div');
+    this.cinemaFadeEl.className = 'nbt-cinema-fade';
+    this.stageEl.appendChild(this.cinemaFadeEl);
 
     if (hasAnyPlaceholderAssets()) {
       const flag = document.createElement('div');
@@ -231,6 +266,36 @@ export class NbtAppShell {
   applyDemoFrame(frame: DemoFrameStateLike, meterOverride?: Partial<MeterData>): void {
     this.manualSeekMode = true;
     this.setDemoMode(true);
+
+    // Apply deterministic 3D cinema camera motion, optical flash, fade & trailer banner
+    const cam = frame.camera;
+    if (cam) {
+      this.viewSlotEl.style.transform =
+        `perspective(2200px) translate3d(${cam.tx.toFixed(2)}px, ${cam.ty.toFixed(2)}px, 0) ` +
+        `scale(${cam.scale.toFixed(5)}) rotateX(${cam.rotX.toFixed(3)}deg) rotateY(${cam.rotY.toFixed(3)}deg)`;
+      this.cinemaVignetteEl.style.opacity = cam.vignette.toFixed(3);
+      this.cinemaRimEl.style.opacity = cam.accentGlow.toFixed(3);
+      this.cinemaRimEl.style.setProperty('--cinema-accent', cam.accentColor);
+      this.cinemaFlashEl.style.opacity = cam.flashWhite.toFixed(3);
+      this.cinemaFadeEl.style.opacity = cam.fadeBlack.toFixed(3);
+    } else {
+      this.viewSlotEl.style.transform = '';
+      this.cinemaVignetteEl.style.opacity = '0';
+      this.cinemaRimEl.style.opacity = '0';
+      this.cinemaFlashEl.style.opacity = '0';
+      this.cinemaFadeEl.style.opacity = '0';
+    }
+
+    const banner = frame.banner;
+    if (banner && banner.opacity > 0.005) {
+      this.cinemaBannerEl.style.opacity = banner.opacity.toFixed(3);
+      this.cinemaBannerEl.style.transform = `translate3d(-50%, ${banner.offsetY.toFixed(1)}px, 0)`;
+      this.cinemaBannerEl.style.setProperty('--banner-accent', banner.accentColor);
+      this.cinemaBannerEyebrowEl.textContent = banner.eyebrow;
+      this.cinemaBannerTitleEl.textContent = banner.title;
+    } else {
+      this.cinemaBannerEl.style.opacity = '0';
+    }
 
     if (frame.view === 'gallery') {
       if (this.currentView !== 'gallery') this.showGallery();

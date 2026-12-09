@@ -45,60 +45,77 @@ function interpolateCurve(points: Array<{ beat: number; value: number }>, beat: 
   return points[points.length - 1].value;
 }
 
-/** Build per-instrument sample-accurate ScheduledWorkletEvent arrays from a DemoTimeline. */
-export function buildScheduleFromTimeline(
+interface StemWindow {
+  startSec: number;
+  endSec: number;
+  gain: number;
+  ringTail: boolean;
+}
+
+/** Build per-instrument sample-accurate ScheduledWorkletEvent arrays AND GainNode stem windows. */
+export function buildScheduleAndGains(
   timeline: DemoTimeline,
   sampleRate: number
-): Map<InstrumentId, ScheduledWorkletEvent[]> {
-  const map = new Map<InstrumentId, ScheduledWorkletEvent[]>();
+): {
+  eventsMap: Map<InstrumentId, ScheduledWorkletEvent[]>;
+  gainWindows: Map<InstrumentId, StemWindow[]>;
+} {
+  const eventsMap = new Map<InstrumentId, ScheduledWorkletEvent[]>();
+  const gainWindows = new Map<InstrumentId, StemWindow[]>();
   for (const id of INSTRUMENT_IDS) {
-    // Start gated off at frame 0; segments ungate cleanly on their exact start frame
-    map.set(id, [{ frame: 0, type: 'gate', value: 0 }]);
+    eventsMap.set(id, [{ frame: 0, type: 'gate', value: 1 }]);
+    gainWindows.set(id, []);
   }
 
   const beatToFrame = (b: number) => Math.max(0, Math.round(b * timeline.beatSec * sampleRate));
 
-  for (const seg of timeline.segments) {
-    const events = map.get(seg.instrumentId)!;
-    const segStartFrame = beatToFrame(seg.startBeat);
-    const segEndFrame = beatToFrame(seg.startBeat + seg.durationBeats);
+  const scheduleBlock = (
+    instrumentId: InstrumentId,
+    presetId: string,
+    startBeat: number,
+    durationBeats: number,
+    notes: Array<{ note: number; velocity: number; startBeat: number; durationBeats: number }>,
+    automations: Array<{ paramId: string; points: Array<{ beat: number; value: number }> }>,
+    gain: number,
+    ringTail: boolean,
+    modWheel?: Array<{ beat: number; value: number }>,
+    pitchBend?: Array<{ beat: number; value: number }>
+  ) => {
+    const events = eventsMap.get(instrumentId)!;
+    const windows = gainWindows.get(instrumentId)!;
+    const segStartFrame = beatToFrame(startBeat);
+    const segEndFrame = beatToFrame(startBeat + durationBeats);
+    const prepFrame = Math.max(0, segStartFrame - 96);
 
-    // Apply preset parameters slightly before (or at) segment start and reset lingering tails cleanly
-    const prepFrame = Math.max(0, segStartFrame - 128);
     if (segStartFrame > 0) {
       events.push({ frame: prepFrame, type: 'allNotesOff' });
     }
-    const spec = INSTRUMENTS[seg.instrumentId];
-    const preset = spec.presets.find((p) => p.id === seg.presetId) ?? spec.presets[0];
+    const spec = INSTRUMENTS[instrumentId];
+    const preset = spec.presets.find((p) => p.id === presetId) ?? spec.presets[0];
     const presetParams = {
-      ...getDefaultParams(seg.instrumentId),
+      ...getDefaultParams(instrumentId),
       ...(preset ? preset.params : {}),
     };
     for (const [paramId, value] of Object.entries(presetParams)) {
       events.push({ frame: prepFrame, type: 'param', paramId, value });
     }
 
-    // Open gate cleanly at segment start
-    events.push({ frame: segStartFrame, type: 'gate', value: 1 });
-
-    // Schedule all notes
-    for (const n of seg.notes) {
-      const onFrame = beatToFrame(seg.startBeat + n.startBeat);
-      const offFrame = Math.min(segEndFrame - 64, beatToFrame(seg.startBeat + n.startBeat + n.durationBeats));
+    for (const n of notes) {
+      const onFrame = beatToFrame(startBeat + n.startBeat);
+      const offFrame = Math.min(segEndFrame - 48, beatToFrame(startBeat + n.startBeat + n.durationBeats));
       events.push({ frame: onFrame, type: 'noteOn', note: n.note, velocity: n.velocity });
       if (offFrame > onFrame) {
         events.push({ frame: offFrame, type: 'noteOff', note: n.note });
       }
     }
 
-    // Schedule dense smooth automation points every ~0.04 beats (~19 ms)
-    for (const auto of seg.automations) {
+    for (const auto of automations) {
       const stepBeats = 0.04;
-      for (let b = 0; b <= seg.durationBeats + 1e-4; b += stepBeats) {
-        const clampedB = Math.min(seg.durationBeats, b);
+      for (let b = 0; b <= durationBeats + 1e-4; b += stepBeats) {
+        const clampedB = Math.min(durationBeats, b);
         const val = interpolateCurve(auto.points, clampedB);
         events.push({
-          frame: beatToFrame(seg.startBeat + clampedB),
+          frame: beatToFrame(startBeat + clampedB),
           type: 'param',
           paramId: auto.paramId,
           value: val,
@@ -106,64 +123,105 @@ export function buildScheduleFromTimeline(
       }
     }
 
-    if (seg.modWheel) {
-      for (let b = 0; b <= seg.durationBeats; b += 0.05) {
-        events.push({
-          frame: beatToFrame(seg.startBeat + b),
-          type: 'modWheel',
-          value: interpolateCurve(seg.modWheel, b),
-        });
+    if (modWheel) {
+      for (let b = 0; b <= durationBeats; b += 0.05) {
+        events.push({ frame: beatToFrame(startBeat + b), type: 'modWheel', value: interpolateCurve(modWheel, b) });
       }
     }
-    if (seg.pitchBend) {
-      for (let b = 0; b <= seg.durationBeats; b += 0.05) {
-        events.push({
-          frame: beatToFrame(seg.startBeat + b),
-          type: 'pitchBend',
-          value: interpolateCurve(seg.pitchBend, b),
-        });
+    if (pitchBend) {
+      for (let b = 0; b <= durationBeats; b += 0.05) {
+        events.push({ frame: beatToFrame(startBeat + b), type: 'pitchBend', value: interpolateCurve(pitchBend, b) });
       }
     }
 
-    // Secondary layer (e.g., KILN temple bell shimmer on endcard)
+    if (!ringTail) {
+      events.push({ frame: Math.max(segStartFrame, segEndFrame - 48), type: 'allNotesOff' });
+    }
+
+    windows.push({
+      startSec: startBeat * timeline.beatSec,
+      endSec: (startBeat + durationBeats) * timeline.beatSec,
+      gain,
+      ringTail,
+    });
+  };
+
+  for (const seg of timeline.segments) {
+    if (seg.useFinaleTrack) continue;
+
+    const ringTail = seg.view === 'endcard' || seg.view === 'gallery';
+    scheduleBlock(
+      seg.instrumentId,
+      seg.presetId,
+      seg.startBeat,
+      seg.durationBeats,
+      seg.notes,
+      seg.automations,
+      seg.heroGain ?? 1.0,
+      ringTail,
+      seg.modWheel,
+      seg.pitchBend
+    );
+
     if (seg.secondaryInstrumentId && seg.secondaryNotes) {
-      const secEvents = map.get(seg.secondaryInstrumentId)!;
-      const secSpec = INSTRUMENTS[seg.secondaryInstrumentId];
-      const bellPreset = secSpec.presets.find((p) => p.id === 'temple-bell') ?? secSpec.presets[0];
-      const secParams = {
-        ...getDefaultParams(seg.secondaryInstrumentId),
-        ...(bellPreset ? bellPreset.params : {}),
-      };
-      for (const [paramId, value] of Object.entries(secParams)) {
-        secEvents.push({ frame: prepFrame, type: 'param', paramId, value });
-      }
-      secEvents.push({ frame: segStartFrame, type: 'gate', value: 1 });
-      for (const n of seg.secondaryNotes) {
-        const onFrame = beatToFrame(seg.startBeat + n.startBeat);
-        const offFrame = Math.min(segEndFrame - 64, beatToFrame(seg.startBeat + n.startBeat + n.durationBeats));
-        secEvents.push({ frame: onFrame, type: 'noteOn', note: n.note, velocity: n.velocity });
-        if (offFrame > onFrame) {
-          secEvents.push({ frame: offFrame, type: 'noteOff', note: n.note });
-        }
-      }
-      if (seg.view !== 'endcard') {
-        secEvents.push({ frame: Math.max(segStartFrame, segEndFrame - 192), type: 'gate', value: 0 });
-      }
+      scheduleBlock(
+        seg.secondaryInstrumentId,
+        'temple-bell',
+        seg.startBeat,
+        seg.durationBeats,
+        seg.secondaryNotes,
+        [],
+        0.52,
+        ringTail
+      );
     }
 
-    // Close gate cleanly right at hard-cut boundary (except final endcard which rings out)
-    if (seg.view !== 'endcard') {
-      const cutGateFrame = Math.max(segStartFrame, segEndFrame - 192); // 4ms before cut
-      events.push({ frame: cutGateFrame, type: 'gate', value: 0 });
-      events.push({ frame: segEndFrame, type: 'allNotesOff' });
+    if (seg.backingLayers) {
+      for (const layer of seg.backingLayers) {
+        scheduleBlock(
+          layer.instrumentId,
+          layer.presetId,
+          seg.startBeat,
+          seg.durationBeats,
+          layer.notes,
+          layer.automations ?? [],
+          layer.gain,
+          ringTail
+        );
+      }
     }
   }
 
-  // Sort every instrument's schedule stably by frame
-  for (const events of map.values()) {
+  // Schedule continuous ALL-8 Symphonic Finale tracks seamlessly across rapid visual cuts!
+  for (const track of timeline.finaleTracks ?? []) {
+    scheduleBlock(
+      track.instrumentId,
+      track.presetId,
+      track.startBeat,
+      track.durationBeats,
+      track.notes,
+      track.automations,
+      track.gain,
+      false
+    );
+  }
+
+  for (const events of eventsMap.values()) {
     events.sort((a, b) => a.frame - b.frame);
   }
-  return map;
+  for (const windows of gainWindows.values()) {
+    windows.sort((a, b) => a.startSec - b.startSec);
+  }
+
+  return { eventsMap, gainWindows };
+}
+
+/** Build per-instrument sample-accurate ScheduledWorkletEvent arrays from a DemoTimeline. */
+export function buildScheduleFromTimeline(
+  timeline: DemoTimeline,
+  sampleRate: number
+): Map<InstrumentId, ScheduledWorkletEvent[]> {
+  return buildScheduleAndGains(timeline, sampleRate).eventsMap;
 }
 
 function sendScheduleAndWaitAck(node: AudioWorkletNode, events: ScheduledWorkletEvent[]): Promise<void> {
@@ -287,7 +345,7 @@ export async function renderDemoToWav(
   masterNode.port.postMessage({ type: 'volume', value: masterVolume });
   masterNode.connect(offlineCtx.destination);
 
-  const schedules = buildScheduleFromTimeline(timeline, sampleRate);
+  const { eventsMap, gainWindows } = buildScheduleAndGains(timeline, sampleRate);
   const ackPromises: Promise<void>[] = [];
 
   options.onProgress?.('Scheduling sample-accurate timeline events', 0.3);
@@ -297,8 +355,47 @@ export async function renderDemoToWav(
       numberOfOutputs: 1,
       outputChannelCount: [2],
     });
-    node.connect(masterNode);
-    const events = schedules.get(id) ?? [];
+    const stemGain = offlineCtx.createGain();
+    stemGain.gain.setValueAtTime(0, 0);
+
+    // Apply click-free stem gain envelopes with subtle natural reverb tail release
+    const windows = gainWindows.get(id) ?? [];
+    let prevScheduledGain = 0;
+    for (let i = 0; i < windows.length; i++) {
+      const w = windows[i];
+      const next = windows[i + 1];
+      const fadeInEnd = Math.min(w.endSec, w.startSec + 0.015);
+      if (w.startSec <= 0.001) {
+        stemGain.gain.setValueAtTime(w.gain, 0);
+      } else {
+        stemGain.gain.setValueAtTime(prevScheduledGain, Math.max(0, w.startSec - 0.001));
+        stemGain.gain.linearRampToValueAtTime(w.gain, fadeInEnd);
+      }
+
+      const contiguousNext = next && next.startSec - w.endSec < 0.05;
+      if (contiguousNext) {
+        stemGain.gain.setValueAtTime(w.gain, Math.max(fadeInEnd, w.endSec - 0.015));
+        prevScheduledGain = w.gain;
+      } else if (!w.ringTail) {
+        const tailEnd = next
+          ? Math.min(next.startSec - 0.015, w.endSec + 0.28)
+          : Math.min(timeline.durationSec, w.endSec + 0.28);
+        stemGain.gain.setValueAtTime(w.gain, Math.max(fadeInEnd, w.endSec - 0.01));
+        stemGain.gain.linearRampToValueAtTime(0, Math.max(w.endSec + 0.01, tailEnd));
+        prevScheduledGain = 0;
+      } else if (next) {
+        const tailEnd = Math.min(next.startSec - 0.015, w.endSec + 0.45);
+        stemGain.gain.setValueAtTime(w.gain, Math.max(fadeInEnd, w.endSec));
+        stemGain.gain.linearRampToValueAtTime(0, Math.max(w.endSec + 0.02, tailEnd));
+        prevScheduledGain = 0;
+      } else {
+        prevScheduledGain = w.gain;
+      }
+    }
+
+    node.connect(stemGain);
+    stemGain.connect(masterNode);
+    const events = eventsMap.get(id) ?? [];
     ackPromises.push(sendScheduleAndWaitAck(node, events));
   }
 
@@ -311,7 +408,7 @@ export async function renderDemoToWav(
   const left = audioBuffer.getChannelData(0);
   const right = audioBuffer.numberOfChannels > 1 ? audioBuffer.getChannelData(1) : left;
   const { wavBuffer, peakLinear, peakDb, rmsDb } = encodeWav16(left, right, sampleRate, {
-    fadeOutSec: 0.35,
+    fadeOutSec: 1.25,
   });
 
   const blob = new Blob([wavBuffer], { type: 'audio/wav' });
@@ -367,6 +464,7 @@ export async function renderInstrumentToWav(
     beatSec,
     totalBeats: durationBeats,
     durationSec,
+    finaleTracks: [],
     segments: [
       {
         id: `preview-${instrumentId}`,

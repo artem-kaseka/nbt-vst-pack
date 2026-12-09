@@ -881,3 +881,81 @@
 .nbt-root.is-demo-mode .nbt-endcard-overlay {
   display: none;
 }
+
+/* --- CINEMA CAMERA RIG & TRAILER OVERLAYS (DEMO MODE ONLY) --- */
+.nbt-camera-rig {
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.nbt-cinema-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 42;
+  opacity: 0;
+  box-shadow: inset 0 0 180px rgba(0, 0, 0, 0.85), inset 0 0 60px rgba(0, 0, 0, 0.5);
+}
+
+.nbt-cinema-rim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 43;
+  opacity: 0;
+  box-shadow: inset 0 0 90px color-mix(in srgb, var(--cinema-accent, #38e8ff) 38%, transparent);
+}
+
+.nbt-cinema-banner {
+  position: absolute;
+  left: 50%;
+  bottom: 24px;
+  z-index: 46;
+  pointer-events: none;
+  opacity: 0;
+  padding: 10px 24px;
+  border-radius: 999px;
+  background: rgba(6, 8, 13, 0.86);
+  border: 1px solid color-mix(in srgb, var(--banner-accent, #38e8ff) 45%, rgba(255, 255, 255, 0.16));
+  backdrop-filter: blur(14px);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.78), 0 0 24px color-mix(in srgb, var(--banner-accent, #38e8ff) 22%, transparent);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  white-space: nowrap;
+}
+
+.nbt-cinema-banner-eyebrow {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--banner-accent, #38e8ff);
+}
+
+.nbt-cinema-banner-title {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(244, 247, 252, 0.92);
+}
+
+.nbt-cinema-flash {
+  position: absolute;
+  inset: 0;
+  background: #ffffff;
+  pointer-events: none;
+  z-index: 48;
+  opacity: 0;
+}
+
+.nbt-cinema-fade {
+  position: absolute;
+  inset: 0;
+  background: #000000;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0;
+}

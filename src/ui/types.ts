@@ -54,6 +54,27 @@ export interface GalleryDemoHighlight {
   visible: boolean;
 }
 
+export interface CinemaCameraState {
+  scale: number;      // e.g. 1.0 .. 1.32
+  tx: number;         // translateX in px (on 1920 stage)
+  ty: number;         // translateY in px (on 1080 stage)
+  rotX: number;       // subtle 3D tilt deg
+  rotY: number;       // subtle 3D pan deg
+  fadeBlack: number;  // 0..1 black veil for opening fade-in & closing fade-out
+  flashWhite: number; // 0..1 brief optical cut flash
+  vignette: number;   // 0..1 cinematic edge vignette strength
+  accentGlow: number; // 0..1 beat-synced accent rim glow
+  accentColor: string;
+}
+
+export interface CinemaBannerState {
+  eyebrow: string;    // e.g. "ACT I // STUDIO RACK" or "01 // ORBITAL"
+  title: string;      // e.g. "ANODIZED TITANIUM · WAVETABLE SYNTHESIZER"
+  accentColor: string;
+  opacity: number;    // 0..1
+  offsetY: number;    // px slide-in offset
+}
+
 export interface DemoFrameStateLike {
   timeSec: number;
   durationSec: number;
@@ -72,6 +93,8 @@ export interface DemoFrameStateLike {
   modWheel: number;
   segmentProgress: number;
   galleryHighlight?: GalleryDemoHighlight | null;
+  camera?: CinemaCameraState | null;
+  banner?: CinemaBannerState | null;
 }
 
 export interface ArtManifestEntry {
